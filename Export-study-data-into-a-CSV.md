@@ -1,7 +1,7 @@
-The `prolificli study list` command allows you to specify `--csv`. This will render the studies data in a CSV format to your terminal. If you want that in a file, use the output redirector.
+The `prolific study list` command allows you to specify `--csv`. This will render the studies data in a CSV format to your terminal. If you want that in a file, use the output redirector.
 
 ```shell
-prolificli study list --csv > /tmp/my-awesome-studies.csv
+prolific study list --csv > /tmp/my-awesome-studies.csv
 cat /tmp/my-awesome-studies.csv
 ID,Name,Status,
 62c42d899c697182fc9d030a,Star Wars study,UNPUBLISHED,
