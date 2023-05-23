@@ -32,7 +32,7 @@ The fields you can use are:
 You can run the command like:
 
 ```shell
-prolificli study list --non-interactive --fields="ID,Name,Status,Reward,PlacesTaken"
+prolific study list --non-interactive --fields="ID,Name,Status,Reward,PlacesTaken"
 ```
 
 There is _some support_ for the following fields (but this needs more work):
