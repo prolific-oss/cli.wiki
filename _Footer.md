@@ -1,1 +1,1 @@
-🏡 [Home](https://github.com/benmatselby/prolificli/wiki) | 🐳 [Docker](https://hub.docker.com/repository/docker/benmatselby/prolificli/general)
+🏡 [Home](https://github.com/prolific-oss/cli/wiki) | 🐳 [Docker](https://hub.docker.com/repository/docker/prolificac/prolificli)
