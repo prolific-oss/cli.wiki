@@ -16,11 +16,11 @@ The fields you can use are:
 You can run the command like:
 
 ```shell
-prolificli submission list [study id] --non-interactive --fields="ParticipantID,IsComplete,Status,Reward,IP"
+prolific submission list [study id] --non-interactive --fields="ParticipantID,IsComplete,Status,Reward,IP"
 ```
 
 or
 
 ```shell
-prolificli submission list [study id] --csv --fields="ParticipantID,IsComplete,Status,Reward,IP"
+prolific submission list [study id] --csv --fields="ParticipantID,IsComplete,Status,Reward,IP"
 ```
