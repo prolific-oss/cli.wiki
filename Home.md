@@ -1,6 +1,8 @@
 Welcome to the Prolific CLI wiki!
 
-This wiki aims to help explain some of the features within the application.
+[Here's an AI generated sales pitch of building a CLI version of your product](https://github.com/prolific-oss/cli/wiki/Elevator-pitch-for-our-CLI-application).
+
+Support guides:
 
 - [Create multiple studies via a bash script](https://github.com/prolific-oss/prolificli/wiki/Create-multiple-studies-via-a-bash-script)
 - [Export study data into a CSV](https://github.com/prolific-oss/prolificli/wiki/Export-study-data-into-a-CSV)
