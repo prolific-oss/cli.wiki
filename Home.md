@@ -1,4 +1,4 @@
-Welcome to the `prolificli` wiki!
+Welcome to the Prolific CLI wiki!
 
 This wiki aims to help explain some of the features within the application.
 
