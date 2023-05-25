@@ -9,7 +9,7 @@ We can see some of our competitors have a CLI:
 - [Scale](https://nucleus.scale.com/docs/install-the-cli)
 - [MTurk](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/mturk/index.html)
 
-## Support guides:
+## Support guides
 
 - [Create multiple studies via a bash script](https://github.com/prolific-oss/prolificli/wiki/Create-multiple-studies-via-a-bash-script)
 - [Export study data into a CSV](https://github.com/prolific-oss/prolificli/wiki/Export-study-data-into-a-CSV)
