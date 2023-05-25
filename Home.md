@@ -4,7 +4,10 @@ Welcome to the Prolific CLI wiki!
 
 If we believe that our AI persona-based customers who interact with our system on a day-to-day basis are more technically aligned to software development, then a CLI is a moat. As an engineer having to use a third-party system, we tend to look for CLI tooling that will make our lives easier, and more efficient. Having to load up and use a web application is slow and cumbersome, and not easy to automate. For system-to-system integration the API makes sense, but as an individual would we build our own tools? This is where the CLI is a power user application for those personas. For example, let's say you want to interrogate all webhook events that have been sent to your subscription, this is quicker via the CLI.
 
-We can see our competitors like [Scale also have a CLI](https://nucleus.scale.com/docs/install-the-cli)
+We can see some of our competitors have a CLI:
+
+- [Scale](https://nucleus.scale.com/docs/install-the-cli)
+- [MTurk](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/mturk/index.html)
 
 ## Support guides:
 
