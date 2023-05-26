@@ -1,6 +1,5 @@
 Using `prolific` you could script creating multiple applications in one go. An example using bash is shown below:
 
-
 ```shell
 #!/usr/bin/env bash
 
