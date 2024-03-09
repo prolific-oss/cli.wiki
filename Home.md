@@ -11,3 +11,4 @@ If we believe that our AI persona-based customers who interact with our system o
 - [Export study data into a CSV](https://github.com/prolific-oss/prolificli/wiki/Export-study-data-into-a-CSV)
 - [Field names](https://github.com/prolific-oss/prolificli/wiki/Fields-you-can-use-in-the-non-interactive-list-study-command) you can use in the `study list --non-interactive --fields` command.
 - [Field names](https://github.com/prolific-oss/prolificli/wiki/Fields-you-can-use-in-the-non-interactive-list-submission-command) you can use in the `submission list --csv --fields` command.
+- [Add zsh completions to your system](https://github.com/prolific-oss/cli/wiki/Add-zsh-completions-to-your-system)
